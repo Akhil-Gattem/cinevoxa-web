@@ -1,18 +1,27 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b0a09"><meta name="description" content="Discover films, audience reactions and critic perspectives on Cinevoxa.">
-<title>Cinevoxa — Movies & Reviews</title><link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#0b0a09">
+<meta name="description" content="Explore new movie releases on Cinevoxa. Compare critic reviews and audience ratings, watch trailers, and save films to your watchlist.">
+<meta name="google-site-verification" content="TDcNUerjnCX-JPw7SBX68KJdMf5AJrrXUev01HPZymM">
+<link rel="canonical" href="https://cinevoxa.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cinevoxa">
+<meta property="og:title" content="Cinevoxa — Movie Reviews, Ratings &amp; Trailers">
+<meta property="og:url" content="https://cinevoxa.pages.dev/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Cinevoxa","url":"https://cinevoxa.pages.dev/"}
+</script>
+<title>Cinevoxa — Movie Reviews, Ratings &amp; Trailers</title><link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style>
 html,body{width:100%;height:100%;margin:0;background:#0b0a09;overflow:hidden;font-family:Arial,sans-serif}
 #loading-screen{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0b0a09;color:#fff3e8;z-index:10}
 #loading-screen img{width:160px;height:160px;animation:breathe 2s ease-in-out infinite}
-.title{font-size:36px;font-weight:900;letter-spacing:-1.5px;margin-top:8px}
-.subtitle{color:#c7a991;font-size:10px;letter-spacing:2px;margin-top:16px}
+.title{font-size:36px;font-weight:900;letter-spacing:-1.5px;margin:8px 0 0}
+.subtitle{color:#c7a991;font-size:16px;text-align:center;line-height:1.5;margin:16px 24px 0}
 @keyframes breathe{50%{opacity:.55}}@media(prefers-reduced-motion:reduce){#loading-screen img{animation:none}}
 canvas#ComposeTarget{outline:none;width:100%;height:100%}
 </style></head><body>
-<div id="loading-screen" role="status" aria-label="Loading Cinevoxa"><img src="favicon.svg" alt=""><div class="title">cinevoxa</div><div class="subtitle">SETTING THE STAGE</div></div>
-<canvas id="ComposeTarget"></canvas><script src="composeApp.js"></script>
-<noscript>Cinevoxa needs JavaScript and a browser with WebAssembly support.</noscript>
+<div id="loading-screen" role="status" aria-label="Loading Cinevoxa"><img src="favicon.svg" alt=""><h1 class="title">Cinevoxa</h1><p class="subtitle">Discover movies, compare critic reviews and audience ratings, and find your next watch.</p><noscript><p>Enable JavaScript to open the movie catalog.</p></noscript></div>
+<canvas id="ComposeTarget" aria-label="Cinevoxa movie catalog">Explore movie reviews, ratings, and trailers on Cinevoxa.</canvas><script src="composeApp.js"></script>
 </body></html>
