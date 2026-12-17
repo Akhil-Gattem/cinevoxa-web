@@ -31,7 +31,7 @@
 
     field.value = link;
     document.getElementById('movie-share-whatsapp').href = 'https://wa.me/?text=' + encodeURIComponent(link);
-    document.getElementById('movie-share-email').href = 'mailto:?subject=Cinevoxa%20movie&body=' + encodeURIComponent(link);
+    document.getElementById('movie-share-email').href = 'mailto:?subject=CritiVue%20movie&body=' + encodeURIComponent(link);
     status.textContent = 'Image download started.';
     if (!dialog.open) dialog.showModal();
     copyLink();
